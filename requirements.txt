@@ -1,0 +1,6 @@
+# DefiLlama Watchdog — production skill for TVL, capital flow, and security alerts.
+# Scripts use only the Python standard library (urllib, json, os, sys, time) by default.
+# Optional: uncomment to load .env automatically (so DEFILLAMA_PRO_API_KEY in .env is picked up):
+# python-dotenv>=1.0.0
+# Other optional deps (uncomment if needed):
+# requests>=2.28.0

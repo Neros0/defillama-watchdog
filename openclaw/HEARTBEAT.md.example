@@ -1,0 +1,7 @@
+# Security Heartbeat — DeFi Guardian (defillama-watchdog)
+
+Copy this file to `~/.openclaw/HEARTBEAT.md` after you install OpenClaw. Adjust the path if your skill is installed elsewhere (e.g. under OpenClaw's skills directory).
+
+- Run `python3 scripts/full_briefing.py` every 30 minutes (from the defillama-watchdog skill root).
+- If the output contains **ALERT**, **EMERGENCY**, **ROTATION**, **SENTIMENT**, **BRIDGE_SURGE**, **DUMP_RISK**, or **BULLISH_DIVERGENCE**, send a synthesized summary to my Telegram immediately (follow SKILL.md Execution Policy).
+- If everything is **HEARTBEAT_OK**, do not message me unless it's my 8 AM morning briefing (or I asked for "status" / "full briefing").

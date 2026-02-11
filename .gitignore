@@ -1,0 +1,15 @@
+# Watchdog state (created/updated by scripts)
+assets/last_tvl.json
+assets/last_capital_flow.json
+assets/last_bridge_data.json
+assets/portfolio.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+# Do not commit DEFILLAMA_PRO_API_KEY

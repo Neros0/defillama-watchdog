@@ -1,0 +1,29 @@
+{
+  "watch_list": ["aave-v3", "uniswap-v3", "lido"],
+  "threshold": 0.1,
+  "risk_level": "standard",
+  "pro": {
+    "enabled": true,
+    "use_env_key": true,
+    "features": {
+      "inflows": true,
+      "unlocks": true,
+      "yield_pools": true
+    }
+  },
+  "capital_flow": {
+    "enabled": true,
+    "rotation_chains": ["Ethereum", "Solana", "Arbitrum", "Base", "BSC", "Polygon", "Avalanche"],
+    "rotation_threshold_pct": 1,
+    "sentiment_threshold_pct": 0.5
+  },
+  "metrics_guard": {"enabled": true, "hacks_lookback_days": 7},
+  "bridge": {
+    "enabled": true,
+    "chains": ["Ethereum", "Arbitrum", "Base", "Solana", "Polygon"],
+    "surge_multiplier": 2
+  },
+  "true_growth": {"enabled": true},
+  "unlocks_monitor": {"enabled": true, "next_hours": 72, "supply_threshold_pct": 1},
+  "revenue_guard": {"enabled": true, "revenue_change_threshold_pct": 10, "dataType": "dailyFees"}
+}
